@@ -1,0 +1,20 @@
+KEY MAP - bank 'Kolhan FLP Kit' (FL Studio note names, C5 = middle C = MIDI 60)
+
+  F5   (MIDI 65)  pad  1  Tuf#4   <- used in your beat
+  F#5  (MIDI 66)  pad  2  Tuff   <- used in your beat
+  G5   (MIDI 67)  pad  3  Tuk   <- used in your beat
+  G#5  (MIDI 68)  pad  4  Tukk#3
+  A5   (MIDI 69)  pad  5  Ja Small (+Ja layer)   <- used in your beat
+  A#5  (MIDI 70)  pad  6  Saang   <- used in your beat
+  B5   (MIDI 71)  pad  7  Sing
+  C6   (MIDI 72)  pad  8  Ding 02   <- used in your beat
+  C#6  (MIDI 73)  pad  9  Dii
+  D6   (MIDI 74)  pad 10  Chang   <- used in your beat
+  D#6  (MIDI 75)  pad 11  Chati 02   <- used in your beat
+  E6   (MIDI 76)  pad 12  Cha
+  F6   (MIDI 77)  pad 13  Chaa (+Di layer)
+  F#6  (MIDI 78)  pad 14  Ding 01   <- used in your beat
+  G6   (MIDI 79)  pad 15  4 (6)   <- used in your beat
+  G#6  (MIDI 80)  pad 16  GRV Kick 2024   <- used in your beat
+  A6   (MIDI 81)  pad 17  Tung 98
+  A#6  (MIDI 82)  pad 18  Tung Last   <- used in your beat
